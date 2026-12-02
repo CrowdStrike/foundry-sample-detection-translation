@@ -18,6 +18,10 @@ Enhance your security operations with this powerful extension that leverages Cha
 - Streamline investigation workflows with enriched detection information
 - Maintain comprehensive documentation of security events
 
+The Detection context explorer page lists the context your team has added to detections, and lets you create, edit, and delete entries:
+
+[![The Detection Context Management page, with one context entry attached to a detection](app_docs/detection-context-explorer.png)](app_docs/detection-context-explorer.png)
+
 ## Prerequisites
 
 - The Foundry CLI (instructions below).
