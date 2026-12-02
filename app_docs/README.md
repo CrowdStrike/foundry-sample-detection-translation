@@ -50,6 +50,8 @@ Install this app. You will be requested for the API details you stored in the pr
    - Users can create, edit, view, and delete contextual information
    - All entries are saved to the `detection_context` collection for persistence
 
+![The Detection Context Management page, with one context entry attached to a detection](detection-context-explorer.png)
+
 ## Architecture and Components
 
 This sample demonstrates several powerful Foundry capabilities, including UI extensions that integrate directly into existing Falcon interfaces, workflow integration with Charlotte AI for natural language processing, collections for data persistence, and seamless API integrations with the Falcon platform. Together, these components create a cohesive application that enhances security operations by providing translated detection information and enabling teams to maintain comprehensive documentation of security events.
