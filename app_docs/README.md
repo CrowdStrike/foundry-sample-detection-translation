@@ -7,6 +7,14 @@ Leverage Charlotte AI to provide translation of detection alerts. This applicati
 - Streamline investigation workflows with enriched detection information
 - Maintain comprehensive documentation of security events
 
+## Prerequisites
+
+- **Falcon Foundry, Falcon Insight XDR, Falcon Next-Gen SIEM, or Charlotte Agentic SOAR.** Any one of these [lets you install Foundry apps](https://docs.crowdstrike.com/access?ft:originId=y3b1305d). The base [execution entitlement tier](https://docs.crowdstrike.com/access?ft:originId=oe5fed33) includes 10,000 action executions a month.
+- **Charlotte AI.** The `translate-with-charlotte-ai` workflow uses Charlotte AI to translate detections.
+- **An API client.** The install asks for the client ID, secret, and base URL of a CrowdStrike API client with **Alerts: read** and **Message Center: read**, which the app uses to read detection details, comments, and case information. See Configuration below.
+- **Scopes.** The app itself requests no API scopes. Everything it reads goes through the API client above.
+- **Roles.** Installing needs App User, App Developer, or Falcon Administrator. The app defines no roles of its own, so anyone in your CID can use the sidebar extension and the Detection context explorer page once it's installed.
+
 ## Configuration
 
 This app requires a Crowdstrike API key.
